@@ -27,3 +27,9 @@
 [14] P. Martínez. "El comando NET del CMD - Modificadores al completo". El Blog de soporteTI. https://blog.soporteti.net/el-comando-net-de-nuestro-cmd/ (accedido el 14 de marzo de 2022).
 
 [15] "Cómo usar el comando route en Windows 10". Solvetic. https://www.solvetic.com/tutoriales/article/6594-como-usar-el-comando-route-en-windows-10/ (accedido el 14 de marzo de 2022).
+
+[16] IBM, “Address Resolution Protocol (Protocolo de resolución de direcciones),” [Online]. Available: https://www.ibm.com/docs/es/aix/7.1?topic=protocols-address-resolution-protocol (Accessed: 13-Mar-2022).
+ 
+[17] “Definición de nbtstat,” Diccionario informático. [Online]. Available: https://www.lawebdelprogramador.com/diccionario/NBTStat/ (Accessed: 13-Mar-2022).
+
+[18] JasonGerend, “Sintaxis, contextos Y Formatos de Comandos Netsh,” Microsoft Docs. [Online]. Available: https://docs.microsoft.com/es-es/windows-server/networking/technologies/netsh/netsh-contexts#:~:text=Netsh%20es%20una%20utilidad%20de,archivos%20por%20lotes%20o%20scripts (Accessed: 13-Mar-2022). 
