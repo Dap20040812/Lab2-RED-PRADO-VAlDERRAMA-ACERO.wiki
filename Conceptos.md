@@ -48,9 +48,17 @@
 
 ## ARP
 
-> 
+> El commando Address Resolution Protocol - Protocolo de resolución de direcciones se encarga de convertir las direcciones de internet, en las direcciones exclusivas de hardware del área local. Este se usa para comunicar dos nodos que se encuentre en redes LAN diferentes utilizando direcciones de hardware de bajo nivel.[16]
 
 ## NBTSTAT
+
+> El comando nos permite ver las estadísticas del protocolo y conexiones TCP/IP actuales utilizando NBT (NetBIOS sobre TCP/IP). por lo tanto, es una herramienta que nos permite solucionar problemas con la resolución de nombres llevada a cabo por NetBIOS. En donde encontramos los siguientes comandos:
+* NBTStat –n:  muestra los nombres que fueron registrados de forma local en el sistema por aplicaciones, tales como el servidor y el redirector.
+* NBTStat –c: muestra la caché de nombres NetBIOS, que contiene las traslaciones nombre-dirección para otras computadoras.
+* NBTStat –R: purga la caché de nombres y la carga de nuevo desde el fichero LMHOSTS.
+* NBTStat –a: <nombre> realiza un comando de estado del adaptador NetBIOS contra la computadora especificada por nombre. El comando de estado de adaptador devuelve la tabla de nombres NetBIOS para esa computadora además de la dirección MAC de la tarjeta adaptadora.
+* NBTStat –S:  lista las sesiones NetBIOS en curso y sus estados, incluyendo estadísticas.[17]
+
 
 ## NETSH
 
