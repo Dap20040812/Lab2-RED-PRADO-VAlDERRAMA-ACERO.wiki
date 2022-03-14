@@ -33,3 +33,5 @@
 [17] “Definición de nbtstat,” Diccionario informático. [Online]. Available: https://www.lawebdelprogramador.com/diccionario/NBTStat/ (Accessed: 13-Mar-2022).
 
 [18] JasonGerend, “Sintaxis, contextos Y Formatos de Comandos Netsh,” Microsoft Docs. [Online]. Available: https://docs.microsoft.com/es-es/windows-server/networking/technologies/netsh/netsh-contexts#:~:text=Netsh%20es%20una%20utilidad%20de,archivos%20por%20lotes%20o%20scripts (Accessed: 13-Mar-2022). 
+
+[19]JasonGerend, “Getmac,” Microsoft Docs. [Online]. Available: https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/getmac (Accessed: 13-Mar-2022). 
