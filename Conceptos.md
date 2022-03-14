@@ -66,4 +66,4 @@
 
 ## GETMAC
 
-
+>El comando nos retorna como su nombre lo dice la dirección MAC y la lista de los protocolos asociados a la dirección para las tarjetas de red de cada computador, ya sea de manera local o por la red, este comando es útil cuando se desee pasar la MAC un analizador de red, o para saber los protocolos actuales en use en cada adaptador.[19]
