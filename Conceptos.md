@@ -62,6 +62,8 @@
 
 ## NETSH
 
+>Netsh es un “command-line scripting utility” que nos permite mostrar y modificar la configuración de red de un computador que está actualmente operando. Se utiliza para configuras los equipos remotos y locales ya que nos permite un grupo de comandos en modo de lotes.[18]
+
 ## GETMAC
 
 
